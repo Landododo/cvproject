@@ -1,0 +1,6 @@
+# ignore directories of results and stuff
+*/
+# ignore image files
+*.jpg
+*.jpeg
+*.png
